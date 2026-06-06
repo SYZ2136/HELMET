@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Evaluation outputs (per-run, not source code)
+output/
+cases_dump/
+
+# Local logs
+*.log
+
+# Datasets — keep the data/ directory but ignore its contents.
+# Drop new datasets under data/ following the layout described in README.md.
+data/*
+!data/.gitkeep
+
+# Run-specific eval-set splits (regenerated per checkpoint)
+eval_sets_split_*/

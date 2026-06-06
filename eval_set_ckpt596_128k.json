@@ -1,0 +1,66 @@
+[
+    {
+        "datasets": "alce_asqa_700_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 300,
+        "test_files": "data/alce/asqa_eval_gtr_top2000.json",
+        "demo_files": "prompts/asqa_revised.json",
+        "eval_size": 948
+    },
+    {
+        "datasets": "alce_qampari_700_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 300,
+        "test_files": "data/alce/qampari_eval_gtr_top2000.json",
+        "demo_files": "prompts/qampari_revised.json",
+        "eval_size": 1000
+    },
+    {
+        "datasets": "json_kv_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 100,
+        "test_files": "data/json_kv/test_k1800_dep6.jsonl",
+        "demo_files": "",
+        "eval_size": 600
+    },
+    {
+        "datasets": "kilt_popqa_3_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 20,
+        "test_files": "data/kilt/popqa_test_1000_k1000_dep6.jsonl",
+        "demo_files": "data/kilt/popqa_test_1000_k3_dep6.jsonl",
+        "eval_size": 1758
+    },
+    {
+        "datasets": "msmarco_rerank_psg_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 200,
+        "test_files": "data/msmarco/test_reranking_data_k1000_dep3.jsonl",
+        "demo_files": "data/msmarco/test_reranking_data_k10_dep3.jsonl",
+        "eval_size": 123
+    },
+    {
+        "datasets": "ruler_niah_mk_2_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 50,
+        "test_files": "data/ruler/niah_multikey_2/validation_131072.jsonl",
+        "demo_files": "",
+        "eval_size": 100
+    },
+    {
+        "datasets": "ruler_niah_mk_3_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 100,
+        "test_files": "data/ruler/niah_multikey_3/validation_131072.jsonl",
+        "demo_files": "",
+        "eval_size": 100
+    },
+    {
+        "datasets": "ruler_niah_mv_131072",
+        "input_max_length": 131072,
+        "generation_max_length": 50,
+        "test_files": "data/ruler/niah_multivalue/validation_131072.jsonl",
+        "demo_files": "",
+        "eval_size": 100
+    }
+]
